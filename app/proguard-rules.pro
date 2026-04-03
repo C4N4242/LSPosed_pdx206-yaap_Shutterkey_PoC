@@ -1,0 +1,2 @@
+-keep class dev.poc.shutterkey.** { *; }
+-dontwarn de.robv.android.xposed.**

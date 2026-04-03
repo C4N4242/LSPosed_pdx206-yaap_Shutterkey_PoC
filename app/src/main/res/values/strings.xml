@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LSPosed ShutterKey PoC</string>
+    <string name="pref_title">シャッターキー起動アプリ</string>
+    <string name="pref_summary_none">未選択（タップして選択）</string>
+    <string name="picker_title">シャッターキー起動アプリを選択</string>
+</resources>
